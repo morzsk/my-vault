@@ -1,0 +1,2 @@
+- https://silent-tower.net/projects/visual-overview-malloc
+- https://samwho.dev/memory-allocation/
