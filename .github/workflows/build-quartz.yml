@@ -48,12 +48,12 @@ jobs:
 
       - name: Add linked vault assets
         run: |
-          mkdir -p quartz/content/resources
+          mkdir -p quartz/content/Resources
 
           for asset_directory in Images Exports; do
-            source_directory="vault/resources/$asset_directory"
+            source_directory="vault/Resources/$asset_directory"
             if [[ -d "$source_directory" ]]; then
-              cp -a "$source_directory" "quartz/content/resources/"
+              cp -a "$source_directory" "quartz/content/Resources/"
             fi
           done
 

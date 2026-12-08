@@ -2,6 +2,8 @@
 /.obsidian/workspace*.json
 /.obsidian/cache/
 /.sync/
+/.stfolder/
+.stfolder/
 /.trash/
 
 # Make.md generated state
@@ -17,3 +19,7 @@ Thumbs.db
 
 # Quartz is configured ephemerally by GitHub Actions
 /quartz.config.yaml
+
+# General
+./Notes/Solutions/
+/./Notes/Solutions/

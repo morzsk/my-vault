@@ -40,12 +40,12 @@
   "expandedSpaces": [
     "/",
     "//maths",
-    "//resources/resources/Excalidraw/resources/Excalidraw/Categories",
-    "//resources/resources/Excalidraw/resources/Excalidraw/Concepts",
-    "//resources/resources/Todo",
+    "//Resources/Resources/Excalidraw/Resources/Excalidraw/Categories",
+    "//Resources/Resources/Excalidraw/Resources/Excalidraw/Concepts",
+    "//Resources/Resources/Todo",
     "//Archive",
     "//Zarchive",
-    "//resources"
+    "//Resources"
   ],
   "expandFolderOnClick": true,
   "spacesFolder": "Tags",
@@ -60,7 +60,7 @@
     "_blocks"
   ],
   "newFileLocation": "folder",
-  "newFileFolderPath": "src",
+  "newFileFolderPath": "Src",
   "inlineBacklinks": false,
   "inlineContext": true,
   "inlineBacklinksExpanded": false,

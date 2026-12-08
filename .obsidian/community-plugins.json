@@ -1,8 +1,9 @@
 [
   "obsidian-excalidraw-plugin",
   "obsidian-latex-suite",
-  "obsidian-minimal-settings",
   "obsidian-spaced-repetition",
   "obsidian-smart-typography",
-  "obsidian-pandoc"
+  "obsidian-pandoc",
+  "excalidraw-extras",
+  "obsidian-minimal-settings"
 ]

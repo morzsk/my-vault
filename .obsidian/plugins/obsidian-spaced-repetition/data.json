@@ -35,7 +35,7 @@
     ],
     "noteTagsToIgnore": [],
     "noteFoldersToIgnore": [
-      "src/",
+      "Src/",
       "Private/",
       "Archive/",
       "Tags/"
@@ -86,7 +86,7 @@
     "showDebugMessages": false,
     "showPaserDebugMessages": false
   },
-  "buryDate": "2026-09-25",
+  "buryDate": "2026-12-08",
   "buryList": [],
   "historyDeck": null,
   "scheduleData": {

@@ -9,7 +9,7 @@ inputs:
   source-directory:
     description: Obsidian content path, relative to the Actions workspace.
     required: false
-    default: vault/src
+    default: vault/Src
   base-url:
     description: Site URL without a protocol; inferred from the repository when omitted.
     required: false

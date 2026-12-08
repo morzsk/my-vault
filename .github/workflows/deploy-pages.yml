@@ -5,9 +5,9 @@ on:
     branches:
       - main
     paths:
-      - src/**
-      - resources/Images/**
-      - resources/Exports/**
+      - Src/**
+      - Resources/Images/**
+      - Resources/Exports/**
       - .github/actions/create-quartz-config/action.yml
       - .github/actions/create-quartz-config/quartz.config.yaml
       - .github/workflows/build-quartz.yml
